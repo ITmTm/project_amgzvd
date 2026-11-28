@@ -199,3 +199,4 @@ $(document).ready(function () {
           title: 'ПВХ-профиль\n58 мм',
           img: CONFIGURATOR_IMGS + '/parameters/pvh_profile.png',
           text: '<a href="/windows/window-lineup/profiles/?tab=econom" target="_blank" class="primary-link">Vektor 58 / Proplex 58 с армированием от 1,5 мм (по ГОСТ)</a> — обеспечит прочность и защиту от ветровой нагрузки',
+          id: 'profile'
