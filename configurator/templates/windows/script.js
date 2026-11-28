@@ -202,3 +202,4 @@ $(document).ready(function () {
           id: 'profile'
         },
         {
+          title: 'Стеклопакет\nдо 32 мм',
