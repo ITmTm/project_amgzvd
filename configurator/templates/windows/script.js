@@ -208,3 +208,4 @@ $(document).ready(function () {
           id: 'glass'
         },
         {
+          title: 'Фурнитура\nmin 6 точек прижима',
