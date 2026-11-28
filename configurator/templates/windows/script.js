@@ -205,3 +205,4 @@ $(document).ready(function () {
           title: 'Стеклопакет\nдо 32 мм',
           img: CONFIGURATOR_IMGS + '/parameters/glass.png',
           text: 'Двухкамерный стеклопакет толщиной до 32 мм — гарантирует высокие показатели теплосбережения',
+          id: 'glass'
