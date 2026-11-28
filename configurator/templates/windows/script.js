@@ -203,3 +203,4 @@ $(document).ready(function () {
         },
         {
           title: 'Стеклопакет\nдо 32 мм',
+          img: CONFIGURATOR_IMGS + '/parameters/glass.png',
