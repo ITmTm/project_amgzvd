@@ -195,3 +195,4 @@ $(document).ready(function () {
     econom: {
       title: 'Окно «Эконом»',
       params: [
+        {
