@@ -196,3 +196,4 @@ $(document).ready(function () {
       title: 'Окно «Эконом»',
       params: [
         {
+          title: 'ПВХ-профиль\n58 мм',
