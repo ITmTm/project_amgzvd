@@ -226,3 +226,4 @@ $(document).ready(function () {
           img: CONFIGURATOR_IMGS + '/parameters/zaglushka_paza_shtapika.png',
           text: 'Защитит от проникновения пыли и влаги, придаст конструкции безупречный внешний вид',
           id: 'plug'
+        }
