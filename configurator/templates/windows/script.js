@@ -216,3 +216,4 @@ $(document).ready(function () {
         },
         {
           title: 'Уплотнитель\nEPDM',
+          img: CONFIGURATOR_IMGS + '/parameters/vspenennyy_uplotnitel_epdm.png',
