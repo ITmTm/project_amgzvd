@@ -223,3 +223,4 @@ $(document).ready(function () {
         },
         {
           title: 'Заглушка паза\nштапика',
+          img: CONFIGURATOR_IMGS + '/parameters/zaglushka_paza_shtapika.png',
