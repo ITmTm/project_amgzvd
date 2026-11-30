@@ -232,3 +232,4 @@ $(document).ready(function () {
         profile: [
           {
             label: 'Vektor 58',
+            suffix: '(белый)',
