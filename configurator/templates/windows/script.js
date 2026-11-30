@@ -233,3 +233,4 @@ $(document).ready(function () {
           {
             label: 'Vektor 58',
             suffix: '(белый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
