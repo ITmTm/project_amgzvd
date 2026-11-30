@@ -237,3 +237,4 @@ $(document).ready(function () {
             url: '/materials/profil-vektor/'
           },
           {
+            label: 'Proplex 58',
