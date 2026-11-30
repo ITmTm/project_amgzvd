@@ -249,3 +249,4 @@ $(document).ready(function () {
         hardware: hardwareEconom,
       },
       checkboxes: checkboxesWithoutWarmProfile,
+    },
