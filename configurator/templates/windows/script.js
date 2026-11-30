@@ -231,3 +231,4 @@ $(document).ready(function () {
       dropdowns: {
         profile: [
           {
+            label: 'Vektor 58',
