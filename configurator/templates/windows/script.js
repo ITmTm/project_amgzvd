@@ -238,3 +238,4 @@ $(document).ready(function () {
           },
           {
             label: 'Proplex 58',
+            suffix: '(белый)',
