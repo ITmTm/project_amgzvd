@@ -239,3 +239,4 @@ $(document).ready(function () {
           {
             label: 'Proplex 58',
             suffix: '(белый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
