@@ -243,3 +243,4 @@ $(document).ready(function () {
             url: '/materials/profil-proplex/'
           },
         ],
+        glass: glassList,
