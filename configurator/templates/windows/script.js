@@ -268,3 +268,4 @@ $(document).ready(function () {
         {
           title: 'Фурнитура\nmin 6 точек прижима',
           img: CONFIGURATOR_IMGS + '/parameters/furnitura.png',
+        // text: '<a href="/materials/pvh_ruchki" target="_blank" class="primary-link">ФУТУРУСС</a> / <a href="/materials/pvh_ruchki" target="_blank" class="primary-link">МАКО «Мульти-Эко»</a> обеспечит плотный прижим по всему периметру и придаст надёжную звукоизоляцию',
