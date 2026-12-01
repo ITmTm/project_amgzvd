@@ -253,3 +253,4 @@ $(document).ready(function () {
     comfort: {
       title: 'Окно «Комфорт»',
       params: [
+        {
