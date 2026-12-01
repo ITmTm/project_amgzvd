@@ -267,3 +267,4 @@ $(document).ready(function () {
         },
         {
           title: 'Фурнитура\nmin 6 точек прижима',
+          img: CONFIGURATOR_IMGS + '/parameters/furnitura.png',
