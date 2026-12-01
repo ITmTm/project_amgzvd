@@ -251,3 +251,4 @@ $(document).ready(function () {
       checkboxes: checkboxesWithoutWarmProfile,
     },
     comfort: {
+      title: 'Окно «Комфорт»',
