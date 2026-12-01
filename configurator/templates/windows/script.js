@@ -255,3 +255,4 @@ $(document).ready(function () {
       params: [
         {
           title: 'ПВХ-профиль\n70 мм',
+          img: CONFIGURATOR_IMGS + '/parameters/pvh_profile.png',
