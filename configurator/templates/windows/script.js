@@ -254,3 +254,4 @@ $(document).ready(function () {
       title: 'Окно «Комфорт»',
       params: [
         {
+          title: 'ПВХ-профиль\n70 мм',
