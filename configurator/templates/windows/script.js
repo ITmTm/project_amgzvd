@@ -263,3 +263,4 @@ $(document).ready(function () {
           title: 'Стеклопакет\nдо 40 мм',
           img: CONFIGURATOR_IMGS + '/parameters/glass.png',
           text: 'Двухкамерный стеклопакет толщиной до 40 мм — гарантирует высокие показатели теплосбережения',
+          id: 'glass'
