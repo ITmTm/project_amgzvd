@@ -256,3 +256,5 @@ $(document).ready(function () {
         {
           title: 'ПВХ-профиль\n70 мм',
           img: CONFIGURATOR_IMGS + '/parameters/pvh_profile.png',
+          // comfort → params → id: 'profile'
+          text: '<a href="/windows/window-lineup/profiles/?tab=comfort" target="_blank" class="primary-link">Exprof Profecta 70 / Exprof Experta 70 / Kömmerling 70 / PEXAY GRAZIO 70 / PEXAY DELIGHT 70</a> с армированием от 1,5 мм (по ГОСТ) — обеспечит прочность и защиту от ветровой нагрузки',          id: 'profile'
