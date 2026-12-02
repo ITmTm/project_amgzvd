@@ -286,3 +286,4 @@ $(document).ready(function () {
           id: 'plug'
         }
       ],
+      dropdowns: {
