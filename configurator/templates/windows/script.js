@@ -273,3 +273,4 @@ $(document).ready(function () {
           id: 'hardware'
         },
         {
+          title: 'Уплотнитель\nEPDM',
