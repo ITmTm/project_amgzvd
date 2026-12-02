@@ -289,3 +289,4 @@ $(document).ready(function () {
       dropdowns: {
         profile: [
           {
+            label: 'Exprof Profecta 70',
