@@ -276,3 +276,4 @@ $(document).ready(function () {
           title: 'Уплотнитель\nEPDM',
           img: CONFIGURATOR_IMGS + '/parameters/vspenennyy_uplotnitel_epdm.png',
           // text: 'Два контура <a href="/materials" target="_blank" class="primary-link">EPDM-уплотнителей</a> — гарантируют герметичность, исключат продувание и сквозняки',
+          text: 'Два контура EPDM-уплотнителей — гарантируют герметичность, исключат продувание и сквозняки',
