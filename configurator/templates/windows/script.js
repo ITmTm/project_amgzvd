@@ -290,3 +290,4 @@ $(document).ready(function () {
         profile: [
           {
             label: 'Exprof Profecta 70',
+            suffix: '(белый)',
