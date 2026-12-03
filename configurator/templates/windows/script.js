@@ -301,3 +301,4 @@ $(document).ready(function () {
             url: '/materials/profil-exprof/'
           },
           {
+            label: 'Exprof Experta 70',
