@@ -302,3 +302,4 @@ $(document).ready(function () {
           },
           {
             label: 'Exprof Experta 70',
+            suffix: '(белый)',
