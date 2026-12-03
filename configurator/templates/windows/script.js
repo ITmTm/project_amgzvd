@@ -297,3 +297,4 @@ $(document).ready(function () {
           {
             label: 'Exprof Profecta 70',
             suffix: '(коричневый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/brown.svg',
