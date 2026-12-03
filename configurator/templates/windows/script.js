@@ -299,3 +299,4 @@ $(document).ready(function () {
             suffix: '(коричневый)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/brown.svg',
             url: '/materials/profil-exprof/'
+          },
