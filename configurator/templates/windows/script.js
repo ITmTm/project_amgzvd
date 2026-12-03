@@ -309,3 +309,4 @@ $(document).ready(function () {
           {
             label: 'Kömmerling 70',
             suffix: '(белый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
