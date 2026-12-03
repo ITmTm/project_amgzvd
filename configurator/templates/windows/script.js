@@ -296,3 +296,4 @@ $(document).ready(function () {
           },
           {
             label: 'Exprof Profecta 70',
+            suffix: '(коричневый)',
