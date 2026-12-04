@@ -326,3 +326,4 @@ $(document).ready(function () {
           },
           {
             label: 'PEXAY DELIGHT 70',
+            suffix: '(белый)',
