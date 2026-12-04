@@ -328,3 +328,4 @@ $(document).ready(function () {
             label: 'PEXAY DELIGHT 70',
             suffix: '(белый)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
+            url: '/materials/profil-rehau/'
