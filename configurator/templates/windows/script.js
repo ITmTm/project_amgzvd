@@ -320,3 +320,4 @@ $(document).ready(function () {
           },
           {
             label: 'PEXAY GRAZIO 70',
+            suffix: '(белый)',
