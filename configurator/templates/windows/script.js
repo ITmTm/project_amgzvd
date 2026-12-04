@@ -312,3 +312,4 @@ $(document).ready(function () {
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
             url: '/materials/profil-kommerling/'
           },
+          {
