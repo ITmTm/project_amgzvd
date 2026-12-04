@@ -315,3 +315,4 @@ $(document).ready(function () {
           {
             label: 'Kömmerling 70',
             suffix: '(антрацит)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/anthracite.svg',
