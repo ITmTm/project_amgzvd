@@ -319,3 +319,4 @@ $(document).ready(function () {
             url: '/materials/profil-kommerling/'
           },
           {
+            label: 'PEXAY GRAZIO 70',
