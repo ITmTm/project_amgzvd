@@ -314,3 +314,4 @@ $(document).ready(function () {
           },
           {
             label: 'Kömmerling 70',
+            suffix: '(антрацит)',
