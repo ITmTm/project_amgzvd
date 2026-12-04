@@ -325,3 +325,4 @@ $(document).ready(function () {
             url: '/materials/profil-rehau/'
           },
           {
+            label: 'PEXAY DELIGHT 70',
