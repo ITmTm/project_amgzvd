@@ -341,3 +341,4 @@ $(document).ready(function () {
     premium: {
       title: 'Окно «Премиум»',
       params: [
+        {
