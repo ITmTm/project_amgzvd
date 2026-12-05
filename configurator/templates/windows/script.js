@@ -336,3 +336,4 @@ $(document).ready(function () {
         colorInside: colorLaminationList,
         hardware: hardwareEconom,
       },
+      checkboxes: checkboxesWithWarmProfile,
