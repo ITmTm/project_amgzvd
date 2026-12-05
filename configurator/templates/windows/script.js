@@ -338,3 +338,4 @@ $(document).ready(function () {
       },
       checkboxes: checkboxesWithWarmProfile,
     },
+    premium: {
