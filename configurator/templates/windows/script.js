@@ -339,3 +339,4 @@ $(document).ready(function () {
       checkboxes: checkboxesWithWarmProfile,
     },
     premium: {
+      title: 'Окно «Премиум»',
