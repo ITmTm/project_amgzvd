@@ -331,3 +331,4 @@ $(document).ready(function () {
             url: '/materials/profil-rehau/'
           },
         ],
+        glass: glassList,
