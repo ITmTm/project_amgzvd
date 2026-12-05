@@ -337,3 +337,4 @@ $(document).ready(function () {
         hardware: hardwareEconom,
       },
       checkboxes: checkboxesWithWarmProfile,
+    },
