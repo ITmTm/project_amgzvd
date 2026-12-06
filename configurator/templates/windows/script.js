@@ -344,3 +344,4 @@ $(document).ready(function () {
         {
           title: 'ПВХ-профиль\nболее 70 мм',
           img: CONFIGURATOR_IMGS + '/parameters/pvh_profile.png',
+          // premium → params → id: 'profile'
