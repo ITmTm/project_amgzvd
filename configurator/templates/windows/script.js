@@ -346,3 +346,4 @@ $(document).ready(function () {
           img: CONFIGURATOR_IMGS + '/parameters/pvh_profile.png',
           // premium → params → id: 'profile'
           text: '<a href="/windows/window-lineup/profiles/?tab=premium" target="_blank" class="primary-link">Kömmerling 76 / PEXAY INTELIO 80</a> с армированием от 1,5 мм (по ГОСТ) — обеспечит прочность и защиту от ветровой нагрузки',          id: 'profile'
+        },
