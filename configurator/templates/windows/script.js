@@ -348,3 +348,4 @@ $(document).ready(function () {
           text: '<a href="/windows/window-lineup/profiles/?tab=premium" target="_blank" class="primary-link">Kömmerling 76 / PEXAY INTELIO 80</a> с армированием от 1,5 мм (по ГОСТ) — обеспечит прочность и защиту от ветровой нагрузки',          id: 'profile'
         },
         {
+          title: 'Стеклопакет\nдо 48 мм',
