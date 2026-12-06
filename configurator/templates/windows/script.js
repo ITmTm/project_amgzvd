@@ -349,3 +349,4 @@ $(document).ready(function () {
         },
         {
           title: 'Стеклопакет\nдо 48 мм',
+          img: CONFIGURATOR_IMGS + '/parameters/glass.png',
