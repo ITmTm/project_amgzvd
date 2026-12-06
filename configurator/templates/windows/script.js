@@ -352,3 +352,4 @@ $(document).ready(function () {
           img: CONFIGURATOR_IMGS + '/parameters/glass.png',
           text: 'Двухкамерный стеклопакет толщиной до 48 мм — гарантирует высокие показатели теплосбережения',
           id: 'glass'
+        },
