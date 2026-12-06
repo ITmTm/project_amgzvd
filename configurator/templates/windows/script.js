@@ -342,3 +342,4 @@ $(document).ready(function () {
       title: 'Окно «Премиум»',
       params: [
         {
+          title: 'ПВХ-профиль\nболее 70 мм',
