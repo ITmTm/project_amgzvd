@@ -362,3 +362,4 @@ $(document).ready(function () {
         },
         {
           title: 'Вспененный\nуплотнитель EPDM',
+          img: CONFIGURATOR_IMGS + '/parameters/vspenennyy_uplotnitel_epdm.png',
