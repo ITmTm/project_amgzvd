@@ -361,3 +361,4 @@ $(document).ready(function () {
           id: 'hardware'
         },
         {
+          title: 'Вспененный\nуплотнитель EPDM',
