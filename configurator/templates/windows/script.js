@@ -355,3 +355,4 @@ $(document).ready(function () {
         },
         {
           title: 'Фурнитура\n10 точек прижима',
+          img: CONFIGURATOR_IMGS + '/parameters/furnitura.png',
