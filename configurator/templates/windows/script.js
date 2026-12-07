@@ -359,3 +359,4 @@ $(document).ready(function () {
           // text: '<a href="/materials/pvh_ruchki" target="_blank" class="primary-link">ФУТУРУСС</a> / <a href="/materials/pvh_ruchki" target="_blank" class="primary-link">МАКО «Мульти-Матик»</a> обеспечит плотный прижим по всему периметру и придаст надёжную звукоизоляцию',
           text: 'ФУТУРУСС / МАКО «Мульти-Матик» обеспечит плотный прижим по всему периметру и придаст надёжную звукоизоляцию',
           id: 'hardware'
+        },
