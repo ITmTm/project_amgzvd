@@ -354,3 +354,4 @@ $(document).ready(function () {
           id: 'glass'
         },
         {
+          title: 'Фурнитура\n10 точек прижима',
