@@ -375,3 +375,4 @@ $(document).ready(function () {
         }
       ],
       dropdowns: {
+        profile: [
