@@ -368,3 +368,4 @@ $(document).ready(function () {
           id: 'seal'
         },
         {
+          title: 'Заглушка паза\nштапика',
