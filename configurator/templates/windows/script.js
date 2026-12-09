@@ -378,3 +378,4 @@ $(document).ready(function () {
         profile: [
           {
             label: 'Kömmerling 76',
+            suffix: '(белый)',
