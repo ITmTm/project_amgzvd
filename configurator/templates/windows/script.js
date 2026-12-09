@@ -387,3 +387,4 @@ $(document).ready(function () {
                 'Kömmerling 76',
             suffix: '(коричневый)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/brown.svg',
+            url: '/materials/profil-kommerling/'
