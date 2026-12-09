@@ -385,3 +385,4 @@ $(document).ready(function () {
           {
             label:
                 'Kömmerling 76',
+            suffix: '(коричневый)',
