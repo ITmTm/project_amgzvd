@@ -386,3 +386,4 @@ $(document).ready(function () {
             label:
                 'Kömmerling 76',
             suffix: '(коричневый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/brown.svg',
