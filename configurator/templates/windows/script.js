@@ -380,3 +380,4 @@ $(document).ready(function () {
             label: 'Kömmerling 76',
             suffix: '(белый)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
+            url: '/materials/profil-kommerling/'
