@@ -400,3 +400,4 @@ $(document).ready(function () {
             label:
                 'PEXAY INTELIO 80',
             suffix: '(белый)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
