@@ -399,3 +399,4 @@ $(document).ready(function () {
           {
             label:
                 'PEXAY INTELIO 80',
+            suffix: '(белый)',
