@@ -396,3 +396,4 @@ $(document).ready(function () {
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/anthracite.svg',
             url: '/materials/profil-kommerling/'
           },
+          {
