@@ -393,3 +393,4 @@ $(document).ready(function () {
             label:
                 'Kömmerling 76',
             suffix: '(антрацит)',
+            colorImg: CONFIGURATOR_IMGS + '/profile-colors/anthracite.svg',
