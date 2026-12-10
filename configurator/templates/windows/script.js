@@ -395,3 +395,4 @@ $(document).ready(function () {
             suffix: '(антрацит)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/anthracite.svg',
             url: '/materials/profil-kommerling/'
+          },
