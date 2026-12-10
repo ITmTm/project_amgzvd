@@ -401,3 +401,4 @@ $(document).ready(function () {
                 'PEXAY INTELIO 80',
             suffix: '(белый)',
             colorImg: CONFIGURATOR_IMGS + '/profile-colors/white.svg',
+            url: '/materials/profil-rehau/'
