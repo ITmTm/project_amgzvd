@@ -412,3 +412,10 @@ $(document).ready(function () {
       checkboxes: checkboxesWithWarmProfile,
     },
   };
+
+
+  // ================================
+  // СОСТОЯНИЕ
+  // ================================
+
+  var currentType = null;
