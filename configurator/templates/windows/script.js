@@ -410,3 +410,4 @@ $(document).ready(function () {
         hardware: hardwarePremium,
       },
       checkboxes: checkboxesWithWarmProfile,
+    },
