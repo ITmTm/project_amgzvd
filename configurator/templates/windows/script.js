@@ -406,3 +406,4 @@ $(document).ready(function () {
         ],
         glass: glassList,
         colorOutside: colorLaminationList,
+        colorInside: colorLaminationList,
