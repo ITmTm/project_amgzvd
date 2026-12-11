@@ -419,3 +419,4 @@ $(document).ready(function () {
   // ================================
 
   var currentType = null;
+  var currentSashes = 2;
