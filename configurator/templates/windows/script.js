@@ -408,3 +408,4 @@ $(document).ready(function () {
         colorOutside: colorLaminationList,
         colorInside: colorLaminationList,
         hardware: hardwarePremium,
+      },
