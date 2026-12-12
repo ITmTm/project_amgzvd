@@ -424,3 +424,5 @@ $(document).ready(function () {
   var currentView = 'inside'; // inside или outside
 
   // Тип клиента
+  var currentClient = 'legal';
+
