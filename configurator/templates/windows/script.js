@@ -439,4 +439,5 @@ $(document).ready(function () {
 
   function renderConfig(type) {
     var config = windowConfigs[type];
+    if (!config) return;
 
