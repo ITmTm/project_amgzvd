@@ -421,3 +421,4 @@ $(document).ready(function () {
   var currentType = null;
   var currentSashes = 2;
   var currentOpening = '2-type-1';
+  var currentView = 'inside'; // inside или outside
