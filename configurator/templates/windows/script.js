@@ -441,3 +441,5 @@ $(document).ready(function () {
     var config = windowConfigs[type];
     if (!config) return;
 
+    currentType = type;
+
