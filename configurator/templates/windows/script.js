@@ -428,3 +428,5 @@ $(document).ready(function () {
   var legalNoticeTimer = null;
   var legalNoticeShown = false;
 
+  var noticeTexts = {
+
