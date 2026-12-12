@@ -425,4 +425,5 @@ $(document).ready(function () {
 
   // Тип клиента
   var currentClient = 'legal';
+  var legalNoticeTimer = null;
 
