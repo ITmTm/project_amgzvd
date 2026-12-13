@@ -447,4 +447,5 @@ $(document).ready(function () {
     $('#configurator-title').text(config.title);
 
     // 5 карточек параметров
+    var $params = $('#configurator-params');
 
