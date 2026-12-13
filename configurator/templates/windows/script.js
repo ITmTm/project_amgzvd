@@ -460,3 +460,4 @@ $(document).ready(function () {
       var $card = $(
           '<div class="configurator__param-card swiper-slide">' +
           '<div class="configurator__param-title subtitle-h4">' + titleHtml + '</div>' +
+          '<div class="configurator__param-img"><img src="' + param.img + '" alt="' + param.title + '"></div>' +
