@@ -443,3 +443,5 @@ $(document).ready(function () {
 
     currentType = type;
 
+    // Заголовок
+
