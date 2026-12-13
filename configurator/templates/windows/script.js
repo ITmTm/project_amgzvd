@@ -459,3 +459,4 @@ $(document).ready(function () {
       var titleHtml = param.title.replace(/\n/g, '<br>');
       var $card = $(
           '<div class="configurator__param-card swiper-slide">' +
+          '<div class="configurator__param-title subtitle-h4">' + titleHtml + '</div>' +
