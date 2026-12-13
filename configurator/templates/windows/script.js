@@ -446,3 +446,5 @@ $(document).ready(function () {
     // Заголовок
     $('#configurator-title').text(config.title);
 
+    // 5 карточек параметров
+
