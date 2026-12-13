@@ -458,3 +458,4 @@ $(document).ready(function () {
       if (isDeaf && param.id === 'hardware') return;
       var titleHtml = param.title.replace(/\n/g, '<br>');
       var $card = $(
+          '<div class="configurator__param-card swiper-slide">' +
