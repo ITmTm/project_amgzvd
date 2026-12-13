@@ -448,4 +448,5 @@ $(document).ready(function () {
 
     // 5 карточек параметров
     var $params = $('#configurator-params');
+    $params.empty();
 
