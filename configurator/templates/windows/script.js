@@ -457,3 +457,4 @@ $(document).ready(function () {
     $.each(config.params, function (i, param) {
       if (isDeaf && param.id === 'hardware') return;
       var titleHtml = param.title.replace(/\n/g, '<br>');
+      var $card = $(
