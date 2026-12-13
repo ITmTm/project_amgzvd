@@ -444,4 +444,5 @@ $(document).ready(function () {
     currentType = type;
 
     // Заголовок
+    $('#configurator-title').text(config.title);
 
