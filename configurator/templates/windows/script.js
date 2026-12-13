@@ -453,3 +453,5 @@ $(document).ready(function () {
 
     // При глухом окне скрываем карточку фурнитуры
     var isDeaf = currentOpening.indexOf('deaf') !== -1;
+
+    $.each(config.params, function (i, param) {
