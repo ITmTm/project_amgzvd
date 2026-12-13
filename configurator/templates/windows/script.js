@@ -455,3 +455,4 @@ $(document).ready(function () {
     var isDeaf = currentOpening.indexOf('deaf') !== -1;
 
     $.each(config.params, function (i, param) {
+      if (isDeaf && param.id === 'hardware') return;
