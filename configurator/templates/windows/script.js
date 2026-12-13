@@ -450,3 +450,5 @@ $(document).ready(function () {
     var $params = $('#configurator-params');
     $params.empty();
 
+
+    // При глухом окне скрываем карточку фурнитуры
