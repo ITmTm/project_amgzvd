@@ -464,3 +464,4 @@ $(document).ready(function () {
           '<div class="configurator__param-text text-xs">' + param.text + '</div>' +
           '</div>'
       );
+      $params.append($card);
