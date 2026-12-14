@@ -478,3 +478,4 @@ $(document).ready(function () {
 
     // Инициализируем слайдер карточек
     initParamsSwiper();
+  }
