@@ -479,3 +479,11 @@ $(document).ready(function () {
     // Инициализируем слайдер карточек
     initParamsSwiper();
   }
+
+
+// ================================
+// РЕНДЕР ДРОПДАУНОВ
+// ================================
+
+  function renderDropdowns(config) {
+    var dropdowns = config.dropdowns;
