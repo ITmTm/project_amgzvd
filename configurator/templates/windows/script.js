@@ -466,3 +466,6 @@ $(document).ready(function () {
       );
       $params.append($card);
     });
+
+    // Дропдауны
+    renderDropdowns(config);
