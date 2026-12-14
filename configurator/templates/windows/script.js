@@ -490,3 +490,7 @@ $(document).ready(function () {
 
     // Профиль
     renderRadioList('#dropdown-profile', dropdowns.profile, 'cfg_profile_val', true, true);
+
+    // Стеклопакет
+    renderCheckboxList('#dropdown-glass', dropdowns.glass, 'cfg_glass_val', true);
+
