@@ -487,3 +487,6 @@ $(document).ready(function () {
 
   function renderDropdowns(config) {
     var dropdowns = config.dropdowns;
+
+    // Профиль
+    renderRadioList('#dropdown-profile', dropdowns.profile, 'cfg_profile_val', true, true);
