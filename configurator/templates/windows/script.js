@@ -476,4 +476,5 @@ $(document).ready(function () {
     // Превью
     updatePreview(config);
 
-    
+    // Инициализируем слайдер карточек
+    initParamsSwiper();
