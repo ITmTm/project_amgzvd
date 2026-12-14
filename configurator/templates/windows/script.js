@@ -469,3 +469,6 @@ $(document).ready(function () {
 
     // Дропдауны
     renderDropdowns(config);
+
+    // Чекбоксы
+    renderCheckboxes(config, isDeaf);
