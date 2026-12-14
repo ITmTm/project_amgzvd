@@ -472,3 +472,8 @@ $(document).ready(function () {
 
     // Чекбоксы
     renderCheckboxes(config, isDeaf);
+
+    // Превью
+    updatePreview(config);
+
+    
