@@ -499,3 +499,6 @@ $(document).ready(function () {
 
     // Цвет изнутри — те же цвета
     renderRadioList('#dropdown-color-inside', dropdowns.colorInside, 'cfg_color_inside_val', true, true);
+
+    // Фурнитура - без дефолтного выбора
+    renderRadioList('#dropdown-hardware', dropdowns.hardware, 'cfg_hardware_val', false, true);
