@@ -496,3 +496,6 @@ $(document).ready(function () {
 
     // Цвет снаружи
     renderRadioList('#dropdown-color-outside', dropdowns.colorOutside, 'cfg_color_outside_val', true, true);
+
+    // Цвет изнутри — те же цвета
+    renderRadioList('#dropdown-color-inside', dropdowns.colorInside, 'cfg_color_inside_val', true, true);
