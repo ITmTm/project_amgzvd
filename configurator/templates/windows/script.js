@@ -502,3 +502,4 @@ $(document).ready(function () {
 
     // Фурнитура - без дефолтного выбора
     renderRadioList('#dropdown-hardware', dropdowns.hardware, 'cfg_hardware_val', false, true);
+  }
