@@ -494,3 +494,5 @@ $(document).ready(function () {
     // Стеклопакет
     renderCheckboxList('#dropdown-glass', dropdowns.glass, 'cfg_glass_val', true);
 
+    // Цвет снаружи
+    renderRadioList('#dropdown-color-outside', dropdowns.colorOutside, 'cfg_color_outside_val', true, true);
