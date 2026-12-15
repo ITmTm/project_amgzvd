@@ -507,3 +507,5 @@ $(document).ready(function () {
   function renderRadioList($container, items, name, showColor, noDefault) {
     var $el = $($container);
     $el.empty();
+
+    $.each(items, function (i, item) {
