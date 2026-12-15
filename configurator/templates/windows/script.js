@@ -510,3 +510,4 @@ $(document).ready(function () {
 
     $.each(items, function (i, item) {
       var checked = '';
+      if (!noDefault && i === 0) checked = 'checked';
