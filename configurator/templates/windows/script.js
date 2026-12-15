@@ -513,3 +513,4 @@ $(document).ready(function () {
       if (!noDefault && i === 0) checked = 'checked';
 
       var disabled = item.disabled ? 'disabled' : '';
+      var disabledClass = item.disabled ? 'configurator__radio-item--disabled' : '';
