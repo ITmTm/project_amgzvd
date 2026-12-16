@@ -517,3 +517,4 @@ $(document).ready(function () {
 
       var colorDot = '';
       if (showColor) {
+        if (item.colorImg) {
