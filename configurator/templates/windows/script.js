@@ -529,3 +529,4 @@ $(document).ready(function () {
       if (item.url) {
         labelHtml = '<a href="' + item.url + '" target="_blank" class="primary-link">' + item.label + '</a>';
       } else {
+        labelHtml = '<span>' + item.label + '</span>';
