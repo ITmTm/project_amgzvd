@@ -522,3 +522,4 @@ $(document).ready(function () {
         } else if (item.color) {
           var borderStyle = item.color === '#ffffff' ? 'border: 1px solid #D9D9D9;' : '';
           colorDot = '<span class="configurator__color-dot" style="background:' + item.color + ';' + borderStyle + '"></span>';
+        }
