@@ -524,3 +524,5 @@ $(document).ready(function () {
           colorDot = '<span class="configurator__color-dot" style="background:' + item.color + ';' + borderStyle + '"></span>';
         }
       }
+
+      var labelHtml = '';
