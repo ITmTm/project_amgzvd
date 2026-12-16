@@ -526,3 +526,4 @@ $(document).ready(function () {
       }
 
       var labelHtml = '';
+      if (item.url) {
