@@ -516,3 +516,4 @@ $(document).ready(function () {
       var disabledClass = item.disabled ? 'configurator__radio-item--disabled' : '';
 
       var colorDot = '';
+      if (showColor) {
