@@ -519,3 +519,4 @@ $(document).ready(function () {
       if (showColor) {
         if (item.colorImg) {
           colorDot = '<img src="' + item.colorImg + '" class="configurator__color-dot" alt="">';
+        } else if (item.color) {
