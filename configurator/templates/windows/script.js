@@ -535,3 +535,4 @@ $(document).ready(function () {
       var suffixHtml = item.suffix ? ' <span class="configurator__radio-suffix">' + item.suffix + '</span>' : '';
       var $item = $(
           '<label class="configurator__radio-item ' + disabledClass + '"' +
+          (item.previewKey ? ' data-preview-key="' + item.previewKey + '"' : '') +
