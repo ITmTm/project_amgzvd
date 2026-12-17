@@ -545,3 +545,4 @@ $(document).ready(function () {
       );
       $el.append($item);
     });
+  }
