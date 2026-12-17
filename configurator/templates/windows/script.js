@@ -531,3 +531,5 @@ $(document).ready(function () {
       } else {
         labelHtml = '<span>' + item.label + '</span>';
       }
+
+      var suffixHtml = item.suffix ? ' <span class="configurator__radio-suffix">' + item.suffix + '</span>' : '';
