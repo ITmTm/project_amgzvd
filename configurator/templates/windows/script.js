@@ -544,3 +544,4 @@ $(document).ready(function () {
           '</label>'
       );
       $el.append($item);
+    });
