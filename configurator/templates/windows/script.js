@@ -538,3 +538,4 @@ $(document).ready(function () {
           (item.previewKey ? ' data-preview-key="' + item.previewKey + '"' : '') +
           '>' +
           '<input type="radio" name="' + name + '" value="' + item.label + '" ' + checked + ' ' + disabled + '>' +
+          colorDot +
