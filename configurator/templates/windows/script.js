@@ -537,3 +537,4 @@ $(document).ready(function () {
           '<label class="configurator__radio-item ' + disabledClass + '"' +
           (item.previewKey ? ' data-preview-key="' + item.previewKey + '"' : '') +
           '>' +
+          '<input type="radio" name="' + name + '" value="' + item.label + '" ' + checked + ' ' + disabled + '>' +
