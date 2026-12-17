@@ -540,3 +540,4 @@ $(document).ready(function () {
           '<input type="radio" name="' + name + '" value="' + item.label + '" ' + checked + ' ' + disabled + '>' +
           colorDot +
           labelHtml +
+          suffixHtml +
