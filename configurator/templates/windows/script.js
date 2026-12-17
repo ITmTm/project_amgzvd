@@ -543,3 +543,4 @@ $(document).ready(function () {
           suffixHtml +
           '</label>'
       );
+      $el.append($item);
