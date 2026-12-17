@@ -542,3 +542,4 @@ $(document).ready(function () {
           labelHtml +
           suffixHtml +
           '</label>'
+      );
