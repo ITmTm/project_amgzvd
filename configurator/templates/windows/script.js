@@ -536,3 +536,4 @@ $(document).ready(function () {
       var $item = $(
           '<label class="configurator__radio-item ' + disabledClass + '"' +
           (item.previewKey ? ' data-preview-key="' + item.previewKey + '"' : '') +
+          '>' +
