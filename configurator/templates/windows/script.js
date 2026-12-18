@@ -556,3 +556,5 @@ $(document).ready(function () {
       if (showColor && item.colorImg) {
         colorDot = '<img src="' + item.colorImg + '" class="configurator__color-dot" alt="">';
       }
+
+      var checked = item.default ? 'checked' : '';
