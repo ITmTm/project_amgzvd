@@ -553,3 +553,4 @@ $(document).ready(function () {
 
     $.each(items, function (i, item) {
       var colorDot = '';
+      if (showColor && item.colorImg) {
