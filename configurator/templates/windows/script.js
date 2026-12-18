@@ -552,3 +552,4 @@ $(document).ready(function () {
     $el.empty();
 
     $.each(items, function (i, item) {
+      var colorDot = '';
