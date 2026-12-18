@@ -548,3 +548,4 @@ $(document).ready(function () {
   }
 
   function renderCheckboxList($container, items, name, showColor) {
+    var $el = $($container);
