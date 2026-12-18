@@ -550,3 +550,5 @@ $(document).ready(function () {
   function renderCheckboxList($container, items, name, showColor) {
     var $el = $($container);
     $el.empty();
+
+    $.each(items, function (i, item) {
