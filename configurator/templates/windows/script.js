@@ -560,3 +560,4 @@ $(document).ready(function () {
       var checked = item.default ? 'checked' : '';
       var $item = $(
           '<label class="configurator__radio-item">' +
+          '<input type="checkbox" name="' + name + '" value="' + item.label + '" ' + checked + '>' +
