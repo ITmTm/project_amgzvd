@@ -546,3 +546,5 @@ $(document).ready(function () {
       $el.append($item);
     });
   }
+
+  function renderCheckboxList($container, items, name, showColor) {
