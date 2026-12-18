@@ -559,3 +559,4 @@ $(document).ready(function () {
 
       var checked = item.default ? 'checked' : '';
       var $item = $(
+          '<label class="configurator__radio-item">' +
