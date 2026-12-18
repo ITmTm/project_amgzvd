@@ -562,3 +562,4 @@ $(document).ready(function () {
           '<label class="configurator__radio-item">' +
           '<input type="checkbox" name="' + name + '" value="' + item.label + '" ' + checked + '>' +
           colorDot +
+          '<span>' + item.label + '</span>' +
