@@ -577,4 +577,6 @@ $(document).ready(function () {
 
   function renderCheckboxes(config, isDeaf) {
     var cb = config.checkboxes;
-    
+
+    // Тёплый подставочный профиль — показываем только если есть в комплектации
+    if (cb.warmProfile) {
