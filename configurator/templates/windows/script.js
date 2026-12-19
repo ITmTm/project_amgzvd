@@ -583,3 +583,4 @@ $(document).ready(function () {
       $('#checkbox-warm-profile-wrap').show();
     } else {
       $('#checkbox-warm-profile-wrap').hide();
+    }
