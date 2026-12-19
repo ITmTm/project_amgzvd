@@ -565,3 +565,5 @@ $(document).ready(function () {
           '<span>' + item.label + '</span>' +
           '</label>'
       );
+
+      $el.append($item);
