@@ -584,3 +584,6 @@ $(document).ready(function () {
     } else {
       $('#checkbox-warm-profile-wrap').hide();
     }
+
+    // При глухом окне скрываем: Вклейку, Скрытые петли, TiltFirst
+    if (isDeaf) {
