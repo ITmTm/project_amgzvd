@@ -580,3 +580,4 @@ $(document).ready(function () {
 
     // Тёплый подставочный профиль — показываем только если есть в комплектации
     if (cb.warmProfile) {
+      $('#checkbox-warm-profile-wrap').show();
