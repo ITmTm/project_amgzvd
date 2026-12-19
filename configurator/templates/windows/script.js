@@ -576,3 +576,5 @@ $(document).ready(function () {
 // ================================
 
   function renderCheckboxes(config, isDeaf) {
+    var cb = config.checkboxes;
+    
