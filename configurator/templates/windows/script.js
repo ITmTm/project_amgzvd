@@ -582,3 +582,4 @@ $(document).ready(function () {
     if (cb.warmProfile) {
       $('#checkbox-warm-profile-wrap').show();
     } else {
+      $('#checkbox-warm-profile-wrap').hide();
