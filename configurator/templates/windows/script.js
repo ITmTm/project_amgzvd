@@ -564,3 +564,4 @@ $(document).ready(function () {
           colorDot +
           '<span>' + item.label + '</span>' +
           '</label>'
+      );
