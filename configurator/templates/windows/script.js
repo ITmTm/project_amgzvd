@@ -569,3 +569,10 @@ $(document).ready(function () {
       $el.append($item);
     });
   }
+
+
+// ================================
+// РЕНДЕР ЧЕКБОКСОВ
+// ================================
+
+  function renderCheckboxes(config, isDeaf) {
