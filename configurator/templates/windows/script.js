@@ -563,3 +563,4 @@ $(document).ready(function () {
           '<input type="checkbox" name="' + name + '" value="' + item.label + '" ' + checked + '>' +
           colorDot +
           '<span>' + item.label + '</span>' +
+          '</label>'
