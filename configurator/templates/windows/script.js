@@ -599,3 +599,4 @@ $(document).ready(function () {
     // Сначала всегда ставим disabled
     $('#checkbox-hidden-hinges-wrap').addClass('configurator__checkbox-disabled');
     $('#checkbox-hidden-hinges-wrap input').prop('disabled', true);
+    $('#checkbox-tilt-first-wrap').addClass('configurator__checkbox-disabled');
