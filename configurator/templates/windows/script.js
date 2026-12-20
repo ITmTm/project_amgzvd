@@ -589,3 +589,4 @@ $(document).ready(function () {
     if (isDeaf) {
       $('#checkbox-gluing-wrap').hide();
       $('#checkbox-hidden-hinges-wrap').hide();
+      $('#checkbox-tilt-first-wrap').hide();
