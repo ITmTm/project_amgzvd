@@ -601,3 +601,6 @@ $(document).ready(function () {
     $('#checkbox-hidden-hinges-wrap input').prop('disabled', true);
     $('#checkbox-tilt-first-wrap').addClass('configurator__checkbox-disabled');
     $('#checkbox-tilt-first-wrap input').prop('disabled', true);
+
+    // Затем проверяем какая фурнитура сейчас выбрана
+    var selectedHardware = $('input[name="cfg_hardware_val"]:checked').closest('label').find('span, a').first().text();
