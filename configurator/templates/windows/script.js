@@ -595,3 +595,7 @@ $(document).ready(function () {
       $('#checkbox-hidden-hinges-wrap').show();
       $('#checkbox-tilt-first-wrap').show();
     }
+
+    // Сначала всегда ставим disabled
+    $('#checkbox-hidden-hinges-wrap').addClass('configurator__checkbox-disabled');
+    
