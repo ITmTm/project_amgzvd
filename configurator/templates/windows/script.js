@@ -588,3 +588,4 @@ $(document).ready(function () {
     // При глухом окне скрываем: Вклейку, Скрытые петли, TiltFirst
     if (isDeaf) {
       $('#checkbox-gluing-wrap').hide();
+      $('#checkbox-hidden-hinges-wrap').hide();
