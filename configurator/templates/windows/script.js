@@ -605,3 +605,4 @@ $(document).ready(function () {
     // Затем проверяем какая фурнитура сейчас выбрана
     var selectedHardware = $('input[name="cfg_hardware_val"]:checked').closest('label').find('span, a').first().text();
     if (selectedHardware.indexOf('ФУТУРУСС') !== -1) {
+      $('#checkbox-hidden-hinges-wrap').removeClass('configurator__checkbox-disabled');
