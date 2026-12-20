@@ -590,3 +590,4 @@ $(document).ready(function () {
       $('#checkbox-gluing-wrap').hide();
       $('#checkbox-hidden-hinges-wrap').hide();
       $('#checkbox-tilt-first-wrap').hide();
+    } else {
