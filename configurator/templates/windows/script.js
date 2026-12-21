@@ -614,3 +614,4 @@ $(document).ready(function () {
     // Фурнитура дропдаун — скрываем при глухом
     if (isDeaf) {
       $('#dropdown-hardware-wrap').hide();
+    } else {
