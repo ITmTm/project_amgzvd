@@ -625,3 +625,4 @@ $(document).ready(function () {
 // ================================
 
   function updatePreview(config) {
+    var opening = currentOpening;
