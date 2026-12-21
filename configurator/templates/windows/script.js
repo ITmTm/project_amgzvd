@@ -609,3 +609,4 @@ $(document).ready(function () {
       $('#checkbox-hidden-hinges-wrap input').prop('disabled', false);
       $('#checkbox-tilt-first-wrap').removeClass('configurator__checkbox-disabled');
       $('#checkbox-tilt-first-wrap input').prop('disabled', false);
+    }
