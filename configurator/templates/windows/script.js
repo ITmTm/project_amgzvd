@@ -610,3 +610,6 @@ $(document).ready(function () {
       $('#checkbox-tilt-first-wrap').removeClass('configurator__checkbox-disabled');
       $('#checkbox-tilt-first-wrap input').prop('disabled', false);
     }
+
+    // Фурнитура дропдаун — скрываем при глухом
+    if (isDeaf) {
