@@ -616,3 +616,4 @@ $(document).ready(function () {
       $('#dropdown-hardware-wrap').hide();
     } else {
       $('#dropdown-hardware-wrap').show();
+    }
