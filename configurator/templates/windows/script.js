@@ -615,3 +615,4 @@ $(document).ready(function () {
     if (isDeaf) {
       $('#dropdown-hardware-wrap').hide();
     } else {
+      $('#dropdown-hardware-wrap').show();
