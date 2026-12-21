@@ -607,3 +607,4 @@ $(document).ready(function () {
     if (selectedHardware.indexOf('ФУТУРУСС') !== -1) {
       $('#checkbox-hidden-hinges-wrap').removeClass('configurator__checkbox-disabled');
       $('#checkbox-hidden-hinges-wrap input').prop('disabled', false);
+      $('#checkbox-tilt-first-wrap').removeClass('configurator__checkbox-disabled');
