@@ -618,3 +618,10 @@ $(document).ready(function () {
       $('#dropdown-hardware-wrap').show();
     }
   }
+
+
+// ================================
+// ОБНОВЛЕНИЕ ПРЕВЬЮ
+// ================================
+
+  function updatePreview(config) {
