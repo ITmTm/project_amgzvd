@@ -646,3 +646,4 @@ $(document).ready(function () {
         // 1 створка не глухая — без подпапки
         src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + colorKey + '.webp';
       } else {
+        src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + outsideFolder + '/' + colorKey + '.webp';
