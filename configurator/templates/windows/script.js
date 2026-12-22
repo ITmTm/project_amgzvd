@@ -643,3 +643,5 @@ $(document).ready(function () {
         // Глухое — снаружи как изнутри
         src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-inside/deaf/' + colorKey + '.webp';
       } else if (outsideFolder === null) {
+        // 1 створка не глухая — без подпапки
+        src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + colorKey + '.webp';
