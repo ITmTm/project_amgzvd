@@ -636,3 +636,4 @@ $(document).ready(function () {
     var src;
 
     if (currentView === 'outside') {
+      var outsideFolder = outsideFolderMap[opening];
