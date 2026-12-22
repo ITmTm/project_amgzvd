@@ -637,3 +637,4 @@ $(document).ready(function () {
 
     if (currentView === 'outside') {
       var outsideFolder = outsideFolderMap[opening];
+      var isDeaf = opening.indexOf('deaf') !== -1;
