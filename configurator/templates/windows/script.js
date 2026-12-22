@@ -645,3 +645,4 @@ $(document).ready(function () {
       } else if (outsideFolder === null) {
         // 1 створка не глухая — без подпапки
         src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + colorKey + '.webp';
+      } else {
