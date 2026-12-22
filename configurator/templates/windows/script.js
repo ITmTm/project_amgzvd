@@ -640,3 +640,5 @@ $(document).ready(function () {
       var isDeaf = opening.indexOf('deaf') !== -1;
 
       if (isDeaf) {
+        // Глухое — снаружи как изнутри
+        src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-inside/deaf/' + colorKey + '.webp';
