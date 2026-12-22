@@ -632,3 +632,4 @@ $(document).ready(function () {
     // Для 1 и 2 створок — новая логика через маппинги
     var colorName = currentView === 'outside' ? 'cfg_color_outside_val' : 'cfg_color_inside_val';
     var $selectedColor = $('input[name="' + colorName + '"]:checked').closest('label');
+    var colorKey = $selectedColor.data('preview-key') || 'white';
