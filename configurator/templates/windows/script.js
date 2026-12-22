@@ -634,3 +634,5 @@ $(document).ready(function () {
     var $selectedColor = $('input[name="' + colorName + '"]:checked').closest('label');
     var colorKey = $selectedColor.data('preview-key') || 'white';
     var src;
+
+    if (currentView === 'outside') {
