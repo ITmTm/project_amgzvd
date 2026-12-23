@@ -657,3 +657,4 @@ $(document).ready(function () {
       }
       src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-inside/' + typeFolder + '/' + colorKey + '.webp';
     }
+    $('#configurator-preview-img').attr('src', src);
