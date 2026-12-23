@@ -654,3 +654,4 @@ $(document).ready(function () {
         typeFolder = typeFolder.replace('with-handles-and-hinges', 'hidden-hinges');
         typeFolder = typeFolder.replace('with-handle-center', 'hidden-with-handle-center');
         typeFolder = typeFolder.replace('with-handles-sides', 'hidden-with-handles-sides');
+      }
