@@ -656,3 +656,4 @@ $(document).ready(function () {
         typeFolder = typeFolder.replace('with-handles-sides', 'hidden-with-handles-sides');
       }
       src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-inside/' + typeFolder + '/' + colorKey + '.webp';
+    }
