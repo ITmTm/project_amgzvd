@@ -648,3 +648,4 @@ $(document).ready(function () {
       } else {
         src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + outsideFolder + '/' + colorKey + '.webp';
       }
+    } else {
