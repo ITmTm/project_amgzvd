@@ -651,3 +651,4 @@ $(document).ready(function () {
     } else {
       var typeFolder = insideFolderMap[opening] || 'deaf';
       if (hiddenHinges) {
+        typeFolder = typeFolder.replace('with-handles-and-hinges', 'hidden-hinges');
