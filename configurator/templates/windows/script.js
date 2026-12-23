@@ -650,3 +650,4 @@ $(document).ready(function () {
       }
     } else {
       var typeFolder = insideFolderMap[opening] || 'deaf';
+      if (hiddenHinges) {
