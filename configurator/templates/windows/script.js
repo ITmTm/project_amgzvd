@@ -649,3 +649,4 @@ $(document).ready(function () {
         src = CONFIGURATOR_IMGS + '/windows/' + sashes + '/color-lamination-outside/' + outsideFolder + '/' + colorKey + '.webp';
       }
     } else {
+      var typeFolder = insideFolderMap[opening] || 'deaf';
