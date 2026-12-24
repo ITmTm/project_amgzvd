@@ -675,3 +675,4 @@ $(document).ready(function () {
 
     // Сброс состояния
     currentSashes = 2;
+    currentOpening = '2-type-1';
