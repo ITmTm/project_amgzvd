@@ -682,3 +682,4 @@ $(document).ready(function () {
     currentClient = 'legal';
     legalNoticeShown = false;
     if (legalNoticeTimer) {
+      clearTimeout(legalNoticeTimer);
