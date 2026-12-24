@@ -684,3 +684,4 @@ $(document).ready(function () {
     if (legalNoticeTimer) {
       clearTimeout(legalNoticeTimer);
       legalNoticeTimer = null;
+    }
