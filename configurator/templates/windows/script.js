@@ -671,3 +671,4 @@ $(document).ready(function () {
 
     // Предзагружаем превью
     var preloadImg = new Image();
+    preloadImg.src = CONFIGURATOR_IMGS + '/windows/2/color-lamination-inside/with-handles-and-hinges-r/white.webp';
