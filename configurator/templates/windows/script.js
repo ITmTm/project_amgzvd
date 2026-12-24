@@ -666,3 +666,4 @@ $(document).ready(function () {
 // ================================
 
   $(document).on('click', '.window__more_details', function () {
+    var type = $(this).data('type');
