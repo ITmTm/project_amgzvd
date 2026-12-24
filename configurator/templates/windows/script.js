@@ -677,3 +677,6 @@ $(document).ready(function () {
     currentSashes = 2;
     currentOpening = '2-type-1';
     currentView = 'inside';
+
+    // Сброс типа клиента
+    currentClient = 'legal';
