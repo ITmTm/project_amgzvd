@@ -659,3 +659,10 @@ $(document).ready(function () {
     }
     $('#configurator-preview-img').attr('src', src);
   }
+
+
+// ================================
+// ОТКРЫТИЕ ПОП-АПА
+// ================================
+
+  $(document).on('click', '.window__more_details', function () {
