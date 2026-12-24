@@ -681,3 +681,4 @@ $(document).ready(function () {
     // Сброс типа клиента
     currentClient = 'legal';
     legalNoticeShown = false;
+    if (legalNoticeTimer) {
