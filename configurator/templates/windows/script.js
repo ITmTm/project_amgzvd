@@ -694,3 +694,4 @@ $(document).ready(function () {
     $('#configurator-file-wrap').show();
     $('#cfg-count-wrap').hide();
     $('#cfg-address-wrap').hide();
+    $('#cfg_count').val('');
