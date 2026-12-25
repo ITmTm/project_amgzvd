@@ -696,3 +696,5 @@ $(document).ready(function () {
     $('#cfg-address-wrap').hide();
     $('#cfg_count').val('');
     $('#cfg_address').val('');
+
+    $('#cfg_count').prop('disabled', true).val('');
