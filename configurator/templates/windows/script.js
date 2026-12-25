@@ -692,3 +692,4 @@ $(document).ready(function () {
     $('#cfg_client_type').val('legal');
 
     $('#configurator-file-wrap').show();
+    $('#cfg-count-wrap').hide();
