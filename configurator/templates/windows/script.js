@@ -695,3 +695,4 @@ $(document).ready(function () {
     $('#cfg-count-wrap').hide();
     $('#cfg-address-wrap').hide();
     $('#cfg_count').val('');
+    $('#cfg_address').val('');
