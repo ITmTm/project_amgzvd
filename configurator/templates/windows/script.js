@@ -698,3 +698,4 @@ $(document).ready(function () {
     $('#cfg_address').val('');
 
     $('#cfg_count').prop('disabled', true).val('');
+    $('#cfg_address').prop('disabled', true).val('');
