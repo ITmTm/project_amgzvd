@@ -699,3 +699,5 @@ $(document).ready(function () {
 
     $('#cfg_count').prop('disabled', true).val('');
     $('#cfg_address').prop('disabled', true).val('');
+
+// ИНН — показан и активен для юр.лиц по умолчанию
