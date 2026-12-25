@@ -703,3 +703,5 @@ $(document).ready(function () {
 // ИНН — показан и активен для юр.лиц по умолчанию
     $('#configurator-inn-wrap').show();
     $('#cfg_inn').prop('disabled', false).val('');
+
+    $('#configurator-file-input').prop('disabled', false);
