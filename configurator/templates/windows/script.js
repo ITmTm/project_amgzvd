@@ -685,3 +685,6 @@ $(document).ready(function () {
       clearTimeout(legalNoticeTimer);
       legalNoticeTimer = null;
     }
+
+
+    $('.configurator__client-btn').removeClass('active');
