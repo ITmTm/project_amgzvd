@@ -689,3 +689,4 @@ $(document).ready(function () {
 
     $('.configurator__client-btn').removeClass('active');
     $('.configurator__client-btn[data-client="legal"]').addClass('active');
+    $('#cfg_client_type').val('legal');
