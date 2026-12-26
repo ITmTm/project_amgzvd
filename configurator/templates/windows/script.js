@@ -717,3 +717,4 @@ $(document).ready(function () {
     $('.configurator__sash-btn[data-sashes="2"]').addClass('active');
 
     $('.configurator__opening-group').hide();
+    $('.configurator__opening-group[data-sashes-group="2"]').show();
