@@ -723,3 +723,4 @@ $(document).ready(function () {
     $('.configurator__opening-group[data-sashes-group="2"] .configurator__opening-btn[data-opening="2-type-1"]').addClass('active');
 
     $('.configurator__dropdown').removeClass('open');
+    $('.configurator__dropdown-body').hide();
