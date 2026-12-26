@@ -705,3 +705,4 @@ $(document).ready(function () {
     $('#cfg_inn').prop('disabled', false).val('');
 
     $('#configurator-file-input').prop('disabled', false);
+    $('.configurator__submit').appendTo('#configurator-form .primary-privacy');
