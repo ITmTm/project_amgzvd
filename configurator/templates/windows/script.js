@@ -706,3 +706,5 @@ $(document).ready(function () {
 
     $('#configurator-file-input').prop('disabled', false);
     $('.configurator__submit').appendTo('#configurator-form .primary-privacy');
+
+    $('#configurator-form-notice').hide();
