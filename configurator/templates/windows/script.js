@@ -711,3 +711,4 @@ $(document).ready(function () {
     $('#configurator-form-notice-overlay').hide();
     $('#configurator').css('overflow-y', 'auto');
     $('.configurator__preview-toggle-btn').removeClass('active');
+    $('.configurator__preview-toggle-btn[data-view="inside"]').addClass('active');
