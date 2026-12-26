@@ -714,3 +714,4 @@ $(document).ready(function () {
     $('.configurator__preview-toggle-btn[data-view="inside"]').addClass('active');
 
     $('.configurator__sash-btn').removeClass('active');
+    $('.configurator__sash-btn[data-sashes="2"]').addClass('active');
