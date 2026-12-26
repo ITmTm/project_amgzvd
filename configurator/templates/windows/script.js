@@ -709,3 +709,4 @@ $(document).ready(function () {
 
     $('#configurator-form-notice').hide();
     $('#configurator-form-notice-overlay').hide();
+    $('#configurator').css('overflow-y', 'auto');
