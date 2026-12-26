@@ -715,3 +715,5 @@ $(document).ready(function () {
 
     $('.configurator__sash-btn').removeClass('active');
     $('.configurator__sash-btn[data-sashes="2"]').addClass('active');
+
+    $('.configurator__opening-group').hide();
