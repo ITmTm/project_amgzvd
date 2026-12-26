@@ -718,3 +718,5 @@ $(document).ready(function () {
 
     $('.configurator__opening-group').hide();
     $('.configurator__opening-group[data-sashes-group="2"]').show();
+
+    $('.configurator__opening-btn').removeClass('active');
