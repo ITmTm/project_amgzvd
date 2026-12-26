@@ -708,3 +708,4 @@ $(document).ready(function () {
     $('.configurator__submit').appendTo('#configurator-form .primary-privacy');
 
     $('#configurator-form-notice').hide();
+    $('#configurator-form-notice-overlay').hide();
