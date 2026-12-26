@@ -712,3 +712,5 @@ $(document).ready(function () {
     $('#configurator').css('overflow-y', 'auto');
     $('.configurator__preview-toggle-btn').removeClass('active');
     $('.configurator__preview-toggle-btn[data-view="inside"]').addClass('active');
+
+    $('.configurator__sash-btn').removeClass('active');
