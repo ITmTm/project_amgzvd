@@ -732,3 +732,7 @@ $(document).ready(function () {
     $('.configurator__submit').addClass('none-target');
     $('#configurator-form input[name="ml"]').prop('checked', false);
     $('#configurator-form').trigger('reset');
+
+    // Повторно дизейблим после reset
+    $('#cfg_count').prop('disabled', true);
+    
