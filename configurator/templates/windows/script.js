@@ -743,4 +743,4 @@ $(document).ready(function () {
 
     // Сбрасываем все чекбоксы
     $('#configurator-checkboxes input[type="checkbox"]').prop('checked', false);
-    
+    $('#checkbox-hidden-hinges-wrap input').prop('checked', false);
