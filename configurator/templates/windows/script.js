@@ -727,3 +727,6 @@ $(document).ready(function () {
 
     // Рендерим данные
     renderConfig(type);
+
+    // Сбрасываем форму
+    $('.configurator__submit').addClass('none-target');
