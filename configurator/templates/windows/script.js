@@ -740,3 +740,7 @@ $(document).ready(function () {
     // Сбрасываем файл
     $('#configurator-file-input').val('');
     $('#configurator-file-text').text('Загрузить файл');
+
+    // Сбрасываем все чекбоксы
+    $('#configurator-checkboxes input[type="checkbox"]').prop('checked', false);
+    
