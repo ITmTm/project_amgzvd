@@ -745,3 +745,5 @@ $(document).ready(function () {
     $('#configurator-checkboxes input[type="checkbox"]').prop('checked', false);
     $('#checkbox-hidden-hinges-wrap input').prop('checked', false);
     $('#checkbox-tilt-first-wrap input').prop('checked', false);
+
+    $('input[name="cfg_glass_val"]').prop('checked', false);
