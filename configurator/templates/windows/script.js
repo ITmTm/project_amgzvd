@@ -724,3 +724,6 @@ $(document).ready(function () {
 
     $('.configurator__dropdown').removeClass('open');
     $('.configurator__dropdown-body').hide();
+
+    // Рендерим данные
+    renderConfig(type);
