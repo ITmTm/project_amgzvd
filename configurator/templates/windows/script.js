@@ -736,3 +736,6 @@ $(document).ready(function () {
     // Повторно дизейблим после reset
     $('#cfg_count').prop('disabled', true);
     $('#cfg_address').prop('disabled', true);
+
+    // Сбрасываем файл
+    $('#configurator-file-input').val('');
