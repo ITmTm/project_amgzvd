@@ -730,3 +730,4 @@ $(document).ready(function () {
 
     // Сбрасываем форму
     $('.configurator__submit').addClass('none-target');
+    $('#configurator-form input[name="ml"]').prop('checked', false);
