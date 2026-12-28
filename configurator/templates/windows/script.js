@@ -751,3 +751,6 @@ $(document).ready(function () {
 
     $('#configurator-form .primary-form-field__error').remove();
     $('#configurator-form .is-error').removeClass('is-error');
+
+    // Сбрасываем ИНН
+    $('#cfg_inn').removeClass('is-error');
