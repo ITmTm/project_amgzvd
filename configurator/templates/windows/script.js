@@ -750,3 +750,4 @@ $(document).ready(function () {
     $('input[name="cfg_glass_val"][value="С аргоном"]').prop('checked', true);
 
     $('#configurator-form .primary-form-field__error').remove();
+    $('#configurator-form .is-error').removeClass('is-error');
