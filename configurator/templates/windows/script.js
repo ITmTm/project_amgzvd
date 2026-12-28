@@ -764,3 +764,5 @@ $(document).ready(function () {
 
     // Инициализируем маску
     if (typeof Inputmask !== 'undefined') {
+      Inputmask('+7(999)999-99-99').mask(
+          
