@@ -759,3 +759,4 @@ $(document).ready(function () {
     $('#configurator-form input[name="region"]').val('');
     $('#configurator-form .city-dropdown li').css('display', '');
     $('#configurator-form .city-dropdown_list').css('display', '');
+    $('#configurator-form .city-dropdown_empty').hide();
