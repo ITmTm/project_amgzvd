@@ -757,3 +757,4 @@ $(document).ready(function () {
 
     // Сбрасываем Регион
     $('#configurator-form input[name="region"]').val('');
+    $('#configurator-form .city-dropdown li').css('display', '');
