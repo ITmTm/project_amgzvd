@@ -747,3 +747,4 @@ $(document).ready(function () {
     $('#checkbox-tilt-first-wrap input').prop('checked', false);
 
     $('input[name="cfg_glass_val"]').prop('checked', false);
+    $('input[name="cfg_glass_val"][value="С аргоном"]').prop('checked', true);
