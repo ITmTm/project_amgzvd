@@ -754,3 +754,6 @@ $(document).ready(function () {
 
     // Сбрасываем ИНН
     $('#cfg_inn').removeClass('is-error');
+
+    // Сбрасываем Регион
+    $('#configurator-form input[name="region"]').val('');
