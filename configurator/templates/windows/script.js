@@ -761,3 +761,6 @@ $(document).ready(function () {
     $('#configurator-form .city-dropdown_list').css('display', '');
     $('#configurator-form .city-dropdown_empty').hide();
     $('#configurator-form .city-dropdown').removeClass('active');
+
+    // Инициализируем маску
+    if (typeof Inputmask !== 'undefined') {
