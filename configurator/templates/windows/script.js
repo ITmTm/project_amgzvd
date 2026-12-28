@@ -766,3 +766,4 @@ $(document).ready(function () {
     if (typeof Inputmask !== 'undefined') {
       Inputmask('+7(999)999-99-99').mask(
           document.querySelector('#configurator-form input[name="phone"]')
+      );
