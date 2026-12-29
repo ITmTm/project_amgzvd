@@ -787,3 +787,4 @@ $(document).ready(function () {
     $('#configurator').fadeOut(300);
     $('#configurator-overlay').fadeOut(300);
     $('body').removeClass('configurator-open');
+  }
