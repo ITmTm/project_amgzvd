@@ -769,3 +769,4 @@ $(document).ready(function () {
       );
     }
     $('#configurator-overlay').fadeIn(300);
+    $('#configurator').fadeIn(300, function () {
