@@ -773,3 +773,4 @@ $(document).ready(function () {
       // После появления -обновляем Swiper
       if (configuratorParamsSwiper) {
         configuratorParamsSwiper.update();
+      }
