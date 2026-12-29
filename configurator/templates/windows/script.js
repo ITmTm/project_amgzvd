@@ -774,3 +774,4 @@ $(document).ready(function () {
       if (configuratorParamsSwiper) {
         configuratorParamsSwiper.update();
       }
+    });
