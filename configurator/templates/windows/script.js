@@ -788,3 +788,4 @@ $(document).ready(function () {
     $('#configurator-overlay').fadeOut(300);
     $('body').removeClass('configurator-open');
   }
+  $('#configurator-close').on('click', function () {
