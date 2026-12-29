@@ -777,3 +777,10 @@ $(document).ready(function () {
     });
     $('body').addClass('configurator-open');
   });
+
+
+// ================================
+// ЗАКРЫТИЕ ПОП-АПА
+// ================================
+
+  function closeConfigurator() {
