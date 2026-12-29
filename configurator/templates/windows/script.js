@@ -776,3 +776,4 @@ $(document).ready(function () {
       }
     });
     $('body').addClass('configurator-open');
+  });
