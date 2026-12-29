@@ -785,3 +785,4 @@ $(document).ready(function () {
 
   function closeConfigurator() {
     $('#configurator').fadeOut(300);
+    $('#configurator-overlay').fadeOut(300);
