@@ -768,3 +768,4 @@ $(document).ready(function () {
           document.querySelector('#configurator-form input[name="phone"]')
       );
     }
+    $('#configurator-overlay').fadeIn(300);
