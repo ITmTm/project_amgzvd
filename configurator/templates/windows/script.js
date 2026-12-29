@@ -772,3 +772,4 @@ $(document).ready(function () {
     $('#configurator').fadeIn(300, function () {
       // После появления -обновляем Swiper
       if (configuratorParamsSwiper) {
+        configuratorParamsSwiper.update();
