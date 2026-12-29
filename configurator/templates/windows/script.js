@@ -784,3 +784,4 @@ $(document).ready(function () {
 // ================================
 
   function closeConfigurator() {
+    $('#configurator').fadeOut(300);
