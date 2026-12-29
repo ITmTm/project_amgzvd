@@ -770,3 +770,5 @@ $(document).ready(function () {
     }
     $('#configurator-overlay').fadeIn(300);
     $('#configurator').fadeIn(300, function () {
+      // После появления -обновляем Swiper
+      if (configuratorParamsSwiper) {
