@@ -775,3 +775,4 @@ $(document).ready(function () {
         configuratorParamsSwiper.update();
       }
     });
+    $('body').addClass('configurator-open');
