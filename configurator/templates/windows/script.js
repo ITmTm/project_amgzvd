@@ -809,3 +809,4 @@ $(document).ready(function () {
 
   $(document).on('click', '.configurator__sash-btn', function () {
     var sashes = $(this).data('sashes');
+    currentSashes = sashes;
