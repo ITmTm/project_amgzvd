@@ -793,3 +793,4 @@ $(document).ready(function () {
     closeConfigurator();
   });
   $('#configurator-overlay').on('click', function () {
+    closeConfigurator();
