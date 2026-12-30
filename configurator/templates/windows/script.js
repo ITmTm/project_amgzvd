@@ -791,3 +791,4 @@ $(document).ready(function () {
   $('#configurator-close').on('click', function () {
 
     closeConfigurator();
+  });
