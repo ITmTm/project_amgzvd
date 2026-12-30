@@ -795,3 +795,5 @@ $(document).ready(function () {
   $('#configurator-overlay').on('click', function () {
     closeConfigurator();
   });
+
+  $(document).on('keydown', function (e) {
