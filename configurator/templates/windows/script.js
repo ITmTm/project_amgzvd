@@ -789,3 +789,5 @@ $(document).ready(function () {
     $('body').removeClass('configurator-open');
   }
   $('#configurator-close').on('click', function () {
+
+    closeConfigurator();
