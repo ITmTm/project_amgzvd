@@ -800,3 +800,4 @@ $(document).ready(function () {
     if (e.key === 'Escape') {
       closeConfigurator();
     }
+  });
