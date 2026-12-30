@@ -789,9 +789,9 @@ $(document).ready(function () {
     $('body').removeClass('configurator-open');
   }
   $('#configurator-close').on('click', function () {
-
     closeConfigurator();
   });
+
   $('#configurator-overlay').on('click', function () {
     closeConfigurator();
   });
@@ -801,3 +801,10 @@ $(document).ready(function () {
       closeConfigurator();
     }
   });
+
+
+// ================================
+// ПЕРЕКЛЮЧЕНИЕ СТВОРОК
+// ================================
+
+  $(document).on('click', '.configurator__sash-btn', function () {
