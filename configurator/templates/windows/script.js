@@ -794,3 +794,4 @@ $(document).ready(function () {
   });
   $('#configurator-overlay').on('click', function () {
     closeConfigurator();
+  });
