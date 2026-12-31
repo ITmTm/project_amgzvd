@@ -813,3 +813,4 @@ $(document).ready(function () {
 
     // Активная кнопка
     $('.configurator__sash-btn').removeClass('active');
+    $(this).addClass('active');
