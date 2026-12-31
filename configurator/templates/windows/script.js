@@ -819,3 +819,5 @@ $(document).ready(function () {
     $('.configurator__opening-group').hide();
     $('.configurator__opening-group[data-sashes-group="' + sashes + '"]').show();
 
+    // Сбрасываем на первый тип (глухое) новой группы
+    $('.configurator__opening-btn').removeClass('active');
