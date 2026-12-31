@@ -828,3 +828,9 @@ $(document).ready(function () {
     // Перерисовываем
     renderConfig(currentType);
   });
+
+// ================================
+// ПЕРЕКЛЮЧЕНИЕ ТИПА ОТКРЫВАНИЯ
+// ================================
+
+  $(document).on('click', '.configurator__opening-btn', function () {
