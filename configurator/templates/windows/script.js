@@ -817,4 +817,5 @@ $(document).ready(function () {
 
   // Показываем нужную группу иконок
     $('.configurator__opening-group').hide();
+    $('.configurator__opening-group[data-sashes-group="' + sashes + '"]').show();
 
