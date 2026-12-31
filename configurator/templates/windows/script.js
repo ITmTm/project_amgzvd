@@ -827,3 +827,4 @@ $(document).ready(function () {
 
     // Перерисовываем
     renderConfig(currentType);
+  });
