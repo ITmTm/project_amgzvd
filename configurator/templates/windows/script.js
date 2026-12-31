@@ -816,3 +816,5 @@ $(document).ready(function () {
     $(this).addClass('active');
 
   // Показываем нужную группу иконок
+    $('.configurator__opening-group').hide();
+
