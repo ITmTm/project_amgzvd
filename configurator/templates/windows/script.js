@@ -824,3 +824,6 @@ $(document).ready(function () {
     var $firstBtn = $('.configurator__opening-group[data-sashes-group="' + sashes + '"] .configurator__opening-btn').first();
     $firstBtn.addClass('active');
     currentOpening = $firstBtn.data('opening');
+
+    // Перерисовываем
+    renderConfig(currentType);
