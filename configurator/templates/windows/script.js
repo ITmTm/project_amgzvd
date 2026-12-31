@@ -821,3 +821,4 @@ $(document).ready(function () {
 
     // Сбрасываем на первый тип (глухое) новой группы
     $('.configurator__opening-btn').removeClass('active');
+    var $firstBtn = $('.configurator__opening-group[data-sashes-group="' + sashes + '"] .configurator__opening-btn').first();
