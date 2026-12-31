@@ -823,3 +823,4 @@ $(document).ready(function () {
     $('.configurator__opening-btn').removeClass('active');
     var $firstBtn = $('.configurator__opening-group[data-sashes-group="' + sashes + '"] .configurator__opening-btn').first();
     $firstBtn.addClass('active');
+    currentOpening = $firstBtn.data('opening');
