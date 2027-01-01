@@ -842,3 +842,4 @@ $(document).ready(function () {
 
     // Сбрасываем скрытые петли и TiltFirst при смене типа открывания
     $('#checkbox-hidden-hinges-wrap input').prop('checked', false);
+    $('#checkbox-tilt-first-wrap input').prop('checked', false);
