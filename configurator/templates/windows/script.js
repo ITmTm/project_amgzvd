@@ -837,3 +837,5 @@ $(document).ready(function () {
     var $group = $(this).closest('.configurator__opening-group');
     $group.find('.configurator__opening-btn').removeClass('active');
     $(this).addClass('active');
+
+    currentOpening = $(this).data('opening');
