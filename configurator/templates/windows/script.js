@@ -846,3 +846,4 @@ $(document).ready(function () {
 
     // Перерисовываем (меняется превью + логика глухого)
     renderConfig(currentType);
+  });
