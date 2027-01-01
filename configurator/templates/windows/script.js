@@ -858,4 +858,5 @@ $(document).ready(function () {
 
   // Закрываем все
     $('.configurator__dropdown').removeClass('open');
+    $('.configurator__dropdown-body').slideUp(200);
 
