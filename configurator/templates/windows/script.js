@@ -857,3 +857,5 @@ $(document).ready(function () {
     var isOpen = $dropdown.hasClass('open');
 
   // Закрываем все
+    $('.configurator__dropdown').removeClass('open');
+
