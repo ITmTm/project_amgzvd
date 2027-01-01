@@ -852,3 +852,4 @@ $(document).ready(function () {
 // ДРОПДАУНЫ
 // ================================
   $(document).on('click', '.configurator__dropdown-trigger', function () {
+    var $dropdown = $(this).closest('.configurator__dropdown');
