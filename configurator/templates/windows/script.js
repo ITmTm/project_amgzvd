@@ -839,4 +839,6 @@ $(document).ready(function () {
     $(this).addClass('active');
 
     currentOpening = $(this).data('opening');
-// Сбрасываем скрытые петли и TiltFirst при смене типа открывания
+
+    // Сбрасываем скрытые петли и TiltFirst при смене типа открывания
+    $('#checkbox-hidden-hinges-wrap input').prop('checked', false);
