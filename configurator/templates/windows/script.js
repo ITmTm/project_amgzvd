@@ -853,3 +853,4 @@ $(document).ready(function () {
 // ================================
   $(document).on('click', '.configurator__dropdown-trigger', function () {
     var $dropdown = $(this).closest('.configurator__dropdown');
+    var $body = $dropdown.find('.configurator__dropdown-body');
