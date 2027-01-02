@@ -879,3 +879,5 @@ $(document).ready(function () {
 
       // Если сняли фурнитуру — возвращаем disabled скрытым петлям и TiltFirst
       if ($input.attr('name') === 'cfg_hardware_val') {
+        $('#checkbox-hidden-hinges-wrap').addClass('configurator__checkbox-disabled');
+        
