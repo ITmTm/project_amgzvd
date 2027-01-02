@@ -874,3 +874,4 @@ $(document).ready(function () {
   $(document).on('click', '.configurator__radio-item input[type="radio"]', function () {
     var $input = $(this);
     if ($input.data('was-checked')) {
+      $input.prop('checked', false);
