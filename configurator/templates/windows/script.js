@@ -875,3 +875,4 @@ $(document).ready(function () {
     var $input = $(this);
     if ($input.data('was-checked')) {
       $input.prop('checked', false);
+      $input.data('was-checked', false);
