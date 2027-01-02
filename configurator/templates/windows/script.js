@@ -865,3 +865,4 @@ $(document).ready(function () {
       $dropdown.addClass('open');
       $body.slideDown(200);
     }
+  });
