@@ -881,3 +881,4 @@ $(document).ready(function () {
       if ($input.attr('name') === 'cfg_hardware_val') {
         $('#checkbox-hidden-hinges-wrap').addClass('configurator__checkbox-disabled');
         $('#checkbox-hidden-hinges-wrap input').prop('disabled', true).prop('checked', false);
+        $('#checkbox-tilt-first-wrap').addClass('configurator__checkbox-disabled');
