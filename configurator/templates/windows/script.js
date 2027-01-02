@@ -863,4 +863,4 @@ $(document).ready(function () {
     // Открываем текущий если был закрыт
     if (!isOpen) {
       $dropdown.addClass('open');
-      
+      $body.slideDown(200);
