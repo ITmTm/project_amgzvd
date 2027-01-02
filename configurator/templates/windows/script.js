@@ -876,3 +876,6 @@ $(document).ready(function () {
     if ($input.data('was-checked')) {
       $input.prop('checked', false);
       $input.data('was-checked', false);
+
+      // Если сняли фурнитуру — возвращаем disabled скрытым петлям и TiltFirst
+      if ($input.attr('name') === 'cfg_hardware_val') {
