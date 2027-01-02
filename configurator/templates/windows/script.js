@@ -864,3 +864,4 @@ $(document).ready(function () {
     if (!isOpen) {
       $dropdown.addClass('open');
       $body.slideDown(200);
+    }
