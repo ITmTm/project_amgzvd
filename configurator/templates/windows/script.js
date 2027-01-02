@@ -866,3 +866,9 @@ $(document).ready(function () {
       $body.slideDown(200);
     }
   });
+
+// ================================
+// СНЯТИЕ ВЫБОРА РАДИОКНОПКИ ПРИ ПОВТОРНОМ КЛИКЕ
+// ================================
+
+  $(document).on('click', '.configurator__radio-item input[type="radio"]', function () {
