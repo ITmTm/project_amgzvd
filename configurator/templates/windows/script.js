@@ -860,3 +860,5 @@ $(document).ready(function () {
     $('.configurator__dropdown').removeClass('open');
     $('.configurator__dropdown-body').slideUp(200);
 
+    // Открываем текущий если был закрыт
+    if (!isOpen) {
